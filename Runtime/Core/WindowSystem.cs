@@ -90,6 +90,8 @@ namespace EgorLin.UIWidgets.Core {
         [Header("Base Parameters")]
         [Tooltip("Window layer to draw on, all windows are sorting by layer first.")]
         public UIWSLayer layer;
+        [Tooltip("Customize Window layout Z Offset. Useful for World Space")]
+        public float WindowLayoutZOffset;
         [Tooltip("Check if you need to show this window only once.")]
         public bool singleInstance;
         [Tooltip("Force sync screen load even loading set up via async WindowSystem.Show API")]

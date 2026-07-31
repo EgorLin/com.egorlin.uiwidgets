@@ -63,6 +63,7 @@ namespace EgorLin.UIWidgets.Core.Layouts {
                 
             }
             
+            rectTransform.position = new Vector3(rectTransform.position.x, rectTransform.position.y, rectTransform.position.z + window.preferences.WindowLayoutZOffset);
         }
 
         public override void OnDeInit() {
