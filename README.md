@@ -2,7 +2,7 @@
 
 Modular, DI-friendly, `UniTask`-native UI framework for Unity `6000.3+` built on uGUI and TextMeshPro (WebGL, Mobile, Desktop).
 
-Inspired by [**UI.Windows**](https://github.com/chromealex/UI.Windows-submodule) by Alex Silaev ([UI.Windows documentation](https://github.com/chromealex/UI.Windows-submodule/wiki/EN)).
+Inspired by [**UI.Windows**](https://github.com/chromealex/UI.Windows-submodule) by Alex Silaev.
 
 ## Core Features
 
