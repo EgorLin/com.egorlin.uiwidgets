@@ -1,0 +1,27 @@
+{
+  "name": "com.egorlin.uiwidgets.PrimeTween",
+  "rootNamespace": "EgorLin.UIWidgets.PrimeTween",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.uiwidgets.Components",
+    "PrimeTween.Runtime",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UIWIDGETS_PRIMETWEEN"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.kyrylokuzyk.primetween",
+      "expression": "",
+      "define": "UIWIDGETS_PRIMETWEEN"
+    }
+  ],
+  "noEngineReferences": false
+}

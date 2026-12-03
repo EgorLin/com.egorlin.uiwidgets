@@ -1,0 +1,28 @@
+{
+  "name": "com.egorlin.uiwidgets.Addressables",
+  "rootNamespace": "EgorLin.UIWidgets.Addressables",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "UniTask",
+    "UniTask.Addressables"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UIWIDGETS_ADDRESSABLES"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.addressables",
+      "expression": "",
+      "define": "UIWIDGETS_ADDRESSABLES"
+    }
+  ],
+  "noEngineReferences": false
+}

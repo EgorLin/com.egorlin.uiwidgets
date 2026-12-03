@@ -1,0 +1,19 @@
+{
+  "name": "com.egorlin.uiwidgets.Components",
+  "rootNamespace": "EgorLin.UIWidgets.Components",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

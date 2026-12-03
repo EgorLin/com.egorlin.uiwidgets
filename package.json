@@ -1,10 +1,13 @@
 {
   "name": "com.egorlin.uiwidgets",
-  "version": "1.0.7",
+  "version": "2.0.0",
   "displayName": "UI Widgets",
-  "description": "UI Framework",
+  "description": "DI-friendly, UniTask-native UI framework for Unity 6",
   "unity": "6000.3",
-  "dependencies": { 
-    "com.egorlin.keys" : "https://github.com/egorlin/com.egorlin.keys.git#1.1.7"
+  "author": {
+    "name": "EgorLin"
+  },
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
   }
 }

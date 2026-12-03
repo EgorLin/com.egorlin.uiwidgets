@@ -1,0 +1,29 @@
+{
+  "name": "com.egorlin.uiwidgets.EventBus",
+  "rootNamespace": "EgorLin.UIWidgets.EventBus",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.uiwidgets.Components",
+    "com.egorlin.eventbus",
+    "com.egorlin.eventbus.bus",
+    "com.egorlin.eventbus.listener",
+    "com.egorlin.eventbus.publisher"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UIWIDGETS_EVENTBUS"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.egorlin.eventbus",
+      "expression": "",
+      "define": "UIWIDGETS_EVENTBUS"
+    }
+  ],
+  "noEngineReferences": false
+}

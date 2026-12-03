@@ -1,0 +1,31 @@
+{
+  "name": "com.egorlin.uiwidgets.Addressables.Editor",
+  "rootNamespace": "EgorLin.UIWidgets.Addressables.Editor",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.uiwidgets.Addressables",
+    "com.egorlin.uiwidgets.Editor",
+    "Unity.Addressables",
+    "Unity.Addressables.Editor",
+    "Unity.ResourceManager"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UIWIDGETS_ADDRESSABLES"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.addressables",
+      "expression": "",
+      "define": "UIWIDGETS_ADDRESSABLES"
+    }
+  ],
+  "noEngineReferences": false
+}

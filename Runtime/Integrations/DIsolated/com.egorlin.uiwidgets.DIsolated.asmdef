@@ -1,0 +1,25 @@
+{
+  "name": "com.egorlin.uiwidgets.DIsolated",
+  "rootNamespace": "EgorLin.UIWidgets.DIsolated",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.disolated"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UIWIDGETS_DISOLATED"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.egorlin.disolated",
+      "expression": "",
+      "define": "UIWIDGETS_DISOLATED"
+    }
+  ],
+  "noEngineReferences": false
+}
