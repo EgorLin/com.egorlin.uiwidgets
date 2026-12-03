@@ -430,3 +430,9 @@ Each integration assembly compiles **only** when the corresponding package is in
 - `Runtime/Integrations/*` — optional `versionDefines`-gated adapters
 - `Editor/` (`com.egorlin.uiwidgets.Editor`, `Addressables.Editor`) — UI Toolkit settings, inspectors, drawers, wizard, catalog validator, debugger
 - `Tests/` (`EditMode`, `Integrations`, `PlayMode`) — NUnit test suites (add `"com.egorlin.uiwidgets"` to `"testables"` in `Packages/manifest.json` to run in a consumer project)
+
+---
+
+## License
+
+Licensed under the [MIT License](LICENSE.md).
