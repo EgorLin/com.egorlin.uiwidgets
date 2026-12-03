@@ -1,0 +1,26 @@
+{
+  "name": "com.egorlin.uiwidgets.ControllersTree",
+  "rootNamespace": "EgorLin.UIWidgets.ControllersTree",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.controllerstree",
+    "UniTask"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UIWIDGETS_CONTROLLERSTREE"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.egorlin.controllerstree",
+      "expression": "",
+      "define": "UIWIDGETS_CONTROLLERSTREE"
+    }
+  ],
+  "noEngineReferences": false
+}

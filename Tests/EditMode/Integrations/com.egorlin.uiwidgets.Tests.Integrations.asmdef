@@ -1,0 +1,55 @@
+{
+  "name": "com.egorlin.uiwidgets.Tests.Integrations",
+  "rootNamespace": "EgorLin.UIWidgets.Tests.Integrations",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.uiwidgets.Components",
+    "com.egorlin.uiwidgets.URP",
+    "com.egorlin.uiwidgets.DIsolated",
+    "com.egorlin.uiwidgets.EventBus",
+    "com.egorlin.disolated",
+    "com.egorlin.eventbus",
+    "com.egorlin.eventbus.bus",
+    "com.egorlin.eventbus.listener",
+    "com.egorlin.eventbus.publisher",
+    "UniTask",
+    "UnityEngine.UI",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS",
+    "UIWIDGETS_DISOLATED",
+    "UIWIDGETS_EVENTBUS",
+    "UIWIDGETS_URP"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.egorlin.disolated",
+      "expression": "",
+      "define": "UIWIDGETS_DISOLATED"
+    },
+    {
+      "name": "com.egorlin.eventbus",
+      "expression": "",
+      "define": "UIWIDGETS_EVENTBUS"
+    },
+    {
+      "name": "com.unity.render-pipelines.universal",
+      "expression": "",
+      "define": "UIWIDGETS_URP"
+    }
+  ],
+  "noEngineReferences": false
+}

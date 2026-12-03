@@ -1,0 +1,29 @@
+{
+  "name": "com.egorlin.uiwidgets.Tests.EditMode",
+  "rootNamespace": "EgorLin.UIWidgets.Tests.EditMode",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.uiwidgets.Components",
+    "com.egorlin.uiwidgets.Editor",
+    "UniTask",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

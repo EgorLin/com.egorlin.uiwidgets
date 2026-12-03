@@ -1,0 +1,22 @@
+{
+  "name": "com.egorlin.uiwidgets.Editor",
+  "rootNamespace": "EgorLin.UIWidgets.Editor",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "com.egorlin.uiwidgets.Components",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "UniTask"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

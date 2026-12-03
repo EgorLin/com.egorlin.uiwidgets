@@ -1,0 +1,25 @@
+{
+  "name": "com.egorlin.uiwidgets.URP",
+  "rootNamespace": "EgorLin.UIWidgets.URP",
+  "references": [
+    "com.egorlin.uiwidgets.Core",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UIWIDGETS_URP"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.render-pipelines.universal",
+      "expression": "",
+      "define": "UIWIDGETS_URP"
+    }
+  ],
+  "noEngineReferences": false
+}
